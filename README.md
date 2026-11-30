@@ -43,7 +43,8 @@ media-curate/
   ├── .gitignore
   ├── LICENSE
   ├── README.md
-  └── SKILL.md
+  ├── SKILL.md
+  └── repo-name.txt
 ```
 
 ## 说明
